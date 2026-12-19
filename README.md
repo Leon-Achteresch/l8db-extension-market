@@ -13,3 +13,7 @@
 ## Passwortmanager-Sync
 
 `packages/l8db.password-manager-1.6.0.l8db-extension` lädt und speichert l8db-Verbindungen in Keeper, Bitwarden, 1Password oder OpenBao (Anmeldung im Browser per SSO, z. B. Keycloak) über deren offizielle CLI und kann die CLIs per Button installieren. Benötigt l8db 0.7.0 oder neuer. Quellcode unter `source/password-manager/`, Details in [source/password-manager/README.md](source/password-manager/README.md).
+
+## TNS-Namen
+
+`packages/l8db.tnsnames-1.0.0.l8db-extension` listet alle Einträge einer `tnsnames.ora` in der Seitenleiste und legt per Klick eine Oracle-Verbindung mit dem vollständigen Connect-Descriptor an. Quellcode unter `source/tnsnames/`, Details in [source/tnsnames/README.md](source/tnsnames/README.md).

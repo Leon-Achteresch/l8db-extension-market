@@ -18,6 +18,15 @@
       "publisher": "l8db",
       "package": "packages/l8db.password-manager-1.6.0.l8db-extension",
       "sha256": "6f1e4b34d35d730c1b33ed691153b250c493d12298c8a0f03e38d0a46882ba41"
+    },
+    {
+      "id": "l8db.tnsnames",
+      "name": "TNS-Namen",
+      "description": "Zeigt alle Einträge einer tnsnames.ora mit Host, Port und Service und legt per Klick eine Oracle-Verbindung an.",
+      "version": "1.0.0",
+      "publisher": "l8db",
+      "package": "packages/l8db.tnsnames-1.0.0.l8db-extension",
+      "sha256": "a1488d4c877e2a9a651057faea7647383a64c47060f268aecc97c96043e65252"
     }
   ]
 }
